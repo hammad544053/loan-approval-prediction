@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Loan Approval Predictor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .about-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .feature-box {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #667eea;
+        }
+        .model-stats {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            margin: 30px 0;
+        }
+        .stat-item {
+            padding: 20px;
+        }
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .stat-label {
+            color: #666;
+        }
+        .btn-back {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 40px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-back:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="about-card">
+            <h1 class="text-center mb-4">About Loan Approval Predictor</h1>
+            
+            <div class="model-stats">
+                <div class="stat-item">
+                    <div class="stat-value">83.33%</div>
+                    <div class="stat-label">Accuracy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">480</div>
+                    <div class="stat-label">Training Samples</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">11</div>
+                    <div class="stat-label">Features</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">6</div>
+                    <div class="stat-label">ML Models Tested</div>
+                </div>
+            </div>
+            
+            <h3>📊 Project Overview</h3>
+            <p>
+                This is an AI-powered loan approval prediction system that uses Machine Learning to 
+                predict whether a loan application will be approved or rejected. The model analyzes 
+                11 different features from the applicant's profile to make predictions with 83.33% accuracy.
+            </p>
+            
+            <h3 class="mt-4">🤖 Machine Learning Models Used</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="feature-box">
+                        <strong>Random Forest (Selected)</strong>
+                        <p>Accuracy: 83.33% | Best overall performance with low overfitting</p>
+                    </div>
+                    <div class="feature-box">
+                        <strong>Support Vector Machine</strong>
+                        <p>Accuracy: 83.33% | Excellent performance with linear patterns</p>
+                    </div>
+                    <div class="feature-box">
+                        <strong>Logistic Regression</strong>
+                        <p>Accuracy: 83.33% | Simple yet effective for binary classification</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="feature-box">
+                        <strong>Naive Bayes</strong>
+                        <p>Accuracy: 83.33% | Fast prediction with probabilistic approach</p>
+                    </div>
+                    <div class="feature-box">
+                        <strong>Decision Tree</strong>
+                        <p>Accuracy: 77.08% | Good interpretability but prone to overfitting</p>
+                    </div>
+                    <div class="feature-box">
+                        <strong>K-Nearest Neighbors</strong>
+                        <p>Accuracy: 66.67% | Distance-based classification</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h3 class="mt-4">🎯 Key Features Considered</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <ul>
+                        <li><strong>Credit History</strong> (Most important - 46% weight)</li>
+                        <li><strong>Loan Amount</strong> (13% importance)</li>
+                        <li><strong>Applicant Income</strong> (13% importance)</li>
+                        <li><strong>Co-applicant Income</strong> (8% importance)</li>
+                        <li><strong>Loan Term</strong> (5% importance)</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <ul>
+                        <li><strong>Gender</strong></li>
+                        <li><strong>Marital Status</strong></li>
+                        <li><strong>Number of Dependents</strong></li>
+                        <li><strong>Education Level</strong></li>
+                        <li><strong>Employment Type</strong></li>
+                        <li><strong>Property Area</strong></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3 class="mt-4">🔧 Technology Stack</h3>
+            <div class="feature-box">
+                <strong>Backend:</strong> Python, Flask, Scikit-learn, Pandas, NumPy<br>
+                <strong>Frontend:</strong> HTML, CSS, JavaScript, Bootstrap<br>
+                <strong>ML Models:</strong> Random Forest, SVM, Logistic Regression, etc.<br>
+                <strong>Deployment:</strong> Can be deployed on Heroku, AWS, or local server
+            </div>
+            
+            <h3 class="mt-4">📈 Model Performance</h3>
+            <p>
+                The Random Forest model was selected as the final model because:
+            </p>
+            <ul>
+                <li>✅ Highest testing accuracy (83.33%)</li>
+                <li>✅ Lowest overfitting score</li>
+                <li>✅ Best generalization to new data</li>
+                <li>✅ Provides feature importance insights</li>
+                <li>✅ Handles non-linear relationships well</li>
+            </ul>
+            
+            <div class="text-center mt-5">
+                <a href="/" class="btn btn-back">← Back to Predictor</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html></title>
+</head>
+<body>
+
+</body>
+</html>
